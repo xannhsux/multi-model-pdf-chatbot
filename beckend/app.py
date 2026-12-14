@@ -48,7 +48,7 @@ def _parse_cors_origins() -> list:
     return [origin.strip() for origin in raw.split(",") if origin.strip()]
 
 
-app = FastAPI(title="DSCI-560 Q&A Chatbot")
+app = FastAPI(title="Multi-Model PDF Chatbot")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_parse_cors_origins(),
